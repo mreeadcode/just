@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+        <h1>📝 Todo App</h1>
+
+        <!-- Form -->
+        <form id="todoForm">
+            <input type="text" id="todoInput" placeholder="Add new task...">
+            <button type="submit">Add</button>
+        </form>
+
+        <!-- Filters -->
+        <div class="filters">
+            <button data-filter="all" class="active">All</button>
+            <button data-filter="active">Active</button>
+            <button data-filter="done">Done</button>
+        </div>
+
+        <!-- Todo list -->
+        <div id="todoList"></div>
+
+        <!-- Info -->
+        <div class="info">
+            <span id="count">0 tasks</span>
+            <button id="clearDone">Clear Done</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
